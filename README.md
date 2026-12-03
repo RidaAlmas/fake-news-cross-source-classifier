@@ -10,7 +10,7 @@ Status: in progress. No results yet.
 - It does not check whether a claim is true. It is a triage aid, not a fact-checker.
 
 ## Data
-- FakeNewsNet (https://github.com/KaiDMML/FakeNewsNet), commit PASTE_HASH_HERE
+- FakeNewsNet (https://github.com/KaiDMML/FakeNewsNet), commit 654361e1c8d5baa751baf1dac5032df621652280
 - Only the headline (title) is used as input.
 
 ## How to get the data
