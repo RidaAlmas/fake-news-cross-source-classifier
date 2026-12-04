@@ -1,0 +1,11 @@
+step,dataset,rows,fake,real,fake_share
+1_raw,politifact,1056,432,624,0.409
+1_raw,gossipcop,22140,5323,16817,0.24
+2_drop_empty_titles,politifact,1056,432,624,0.409
+2_drop_empty_titles,gossipcop,22140,5323,16817,0.24
+3_drop_conflicting_labels,politifact,1052,430,622,0.409
+3_drop_conflicting_labels,gossipcop,21784,5154,16630,0.237
+4_drop_duplicates_within_dataset,politifact,981,426,555,0.434
+4_drop_duplicates_within_dataset,gossipcop,20610,4772,15838,0.232
+5_drop_cross_dataset_overlap,politifact,981,426,555,0.434
+5_drop_cross_dataset_overlap,gossipcop,20608,4771,15837,0.232
