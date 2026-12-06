@@ -1,0 +1,180 @@
+test	outcome	id	label	prob	title	domain	my_tag	my_notes
+PF -> PF	FP	politifact95	0	0.662	FindArticles.com	findarticles.com	short	
+PF -> PF	FP	politifact13013	0	0.541	"UN Refugee Agency welcomes arrival of 10,000th Syrian refugee resettled to United States"	unhcr.org	neutral	
+PF -> PF	FP	politifact1315	0	0.74	H1N1 vaccinations to be offered to Guantanamo Bay detainees	cnn.com		
+PF -> PF	FP	politifact6612	0	0.527	About Bright Horizons Child Care & Family Solutions	brighthorizons.com		
+PF -> PF	FP	politifact12945	0	0.762	"To young people who are undocumented: This is your country, too."	medium.com	political	
+PF -> PF	FP	politifact429	0	0.523	Family Policy Alliance	citizenlink.org		
+PF -> PF	FP	politifact11021	0	0.527	Country of Origin Labeling (COOL)	usda.gov		
+PF -> PF	FP	politifact13052	0	0.554	"Most heroin in U.S. now comes across Mexican border, Rob Portman says"	politifact.com		
+PF -> PF	FP	politifact276	0	0.558	Americas 5 Best Governors	time.com		
+PF -> PF	FP	politifact8221	0	0.543	Situation Syria Regional Refugee Response	unhcr.org		
+PF -> PF	FP	politifact13477	0	0.527	Rand Paul: Will Donald Trump betray voters by hiring John Bolton?	rare.us	political	
+PF -> PF	FP	politifact466	0	0.575	Hillary Clinton Sits Down With Bill OReilly			
+PF -> PF	FP	politifact599	0	0.533	Obama Demands Investigation into Subprime Loan Discrimination	archive.org		
+PF -> PF	FP	politifact384	0	0.6	john.he.is	youtube.com		
+PF -> PF	FP	politifact12418	0	0.645	Clinton's Lead Over Trump Shrinks to 3 Points: New NBC News/WSJ Poll	nbcnews.com		
+PF -> PF	FN	politifact15146	1	0.452	ICE removal key goal of Democrats in 2020 election	foxnews.com		
+PF -> PF	FN	politifact15562	1	0.503	George H.W. Bush has died at 94 – New York	nytiwes.com	neutral	
+PF -> PF	FN	politifact14498	1	0.293	Lady Gaga on Twitter	twitter.com	short	
+PF -> PF	FN	politifact15505	1	0.398	Senate Report Admits Clinton ‘Gifted’ Children To Human Traffickers	yournewswire.com	tabloid	
+PF -> PF	FN	politifact15579	1	0.465	US Representatives Promise Implement Of UN Gun-Control Plans	conservativedailypost.com		
+PF -> PF	FN	politifact14908	1	0.497	Delta Force Raids Obama Stronghold in Thailand	someonesbones.com		
+PF -> PF	FN	politifact13949	1	0.461	Neon Nettle	neonnettle.com		
+PF -> PF	FN	politifact14548	1	0.145	The Legislative Process	house.gov		
+PF -> PF	FN	politifact15532	1	0.3	MEXICO’S NEXT PRESIDENT Calls for An Invasion Of The US….	wesupportdonaldtrump.com		
+PF -> PF	FN	politifact14506	1	0.41	Tens of Thousands Of Scientists Declare Climate Change A Hoax	yournewswire.com		
+PF -> PF	FN	politifact14301	1	0.488	Bachmann: “White People Have Suffered More In The Last 8 Years Than Blacks Did During Couple Years Of Slavery”	archive.org		
+PF -> PF	FN	politifact14285	1	0.505	Manager killed 10 employees at checkers on 183st and 27ave	channel24news.com		
+PF -> PF	FN	politifact11773	1	0.504	Virginia Republican Wants Schools To Check Children's Genitals Before Using Bathroom	occupydemocrats.com		
+PF -> PF	FN	politifact14597	1	0.415	"Flight Crew Takes A Knee And Walks Off, Leaving New Orleans Saints Stranded On Runway"	dailyfeed.news		
+GC -> GC	FP	gossipcop-849652	0	0.584	Dwayne ‘the Rock’ Johnson Says He’s Seriously Considering a Presidential Run ... in 2024	theroot.com		
+GC -> GC	FP	gossipcop-904988	0	0.726	Kendall Jenner's Reply to Being Trolled Over Golden Globes Acne	hot969boston.com		
+GC -> GC	FP	gossipcop-887267	0	0.629	Pregnant Duchess Kate Middleton Dances With Paddington Bear	usmagazine.com		
+GC -> GC	FP	gossipcop-843039	0	0.65	"Morning Joe Co-Hosts Joe Scarborough, Mika Brzezinski Are Engaged"	huffingtonpost.com		
+GC -> GC	FP	gossipcop-856384	0	0.649	Nicki Minaj Responds to Nas Dating Rumors	theroot.com		
+GC -> GC	FP	gossipcop-955804	0	0.648	"Thomas Markle Accuses Meghan Markle and Royal Family of Cutting Him Off: ""I Won't Be Silenced"""	theworldnews.net		
+GC -> GC	FP	gossipcop-913080	0	0.579	Why Is Victoria Beckham Not Doing The Spice Girls Reunion Tour? Her Reasoning Sounds Pretty Legit	bustle.com		
+GC -> GC	FP	gossipcop-857123	0	0.797	"‘I’d never make it in Bollywood,’ Brad Pitt tells Shah Rukh Khan"	arabnews.com		
+GC -> GC	FP	gossipcop-881467	0	0.583	Chris Hemsworth argued with Avengers writers over Thor's direction	dailymail.co.uk		
+GC -> GC	FP	gossipcop-860497	0	0.595	Kendall Jenner Only Spent $90 on Fall's Biggest Earring Trend	whowhatwear.com		
+GC -> GC	FP	gossipcop-856610	0	0.73	Kourtney Kardashian tries to 'rescue' Kris Jenner on KUWTK	dailymail.co.uk		
+GC -> GC	FP	gossipcop-923095	0	0.777	Meghan Markle’s nephew not invited to royal wedding	pagesix.com		
+GC -> GC	FP	gossipcop-859926	0	0.572	#OMG: Kourtney Kardashian hopes her kids will MOTIVATE Scott Disick!	timesnownews.com		
+GC -> GC	FP	gossipcop-869480	0	0.942	"Angelina Jolie Talks Brad Pitt, Bell's Palsy in 'Vanity Fair' Cover Story"	hollywoodreporter.com		
+GC -> GC	FP	gossipcop-902601	0	0.587	Pregnant Khloe Kardashian shows off growing baby bump as she works out with sister Kourtney	mirror.co.uk		
+GC -> GC	FP	gossipcop-902922	0	0.678	Kendall Jenner Denies She's Pregnant Too After Photo Sparks Speculation	twoeggz.com		
+GC -> GC	FP	gossipcop-882537	0	0.822	"Kylie Jenner 'is not confirming anything' over pregnancy, says Kris"	metro.co.uk		
+GC -> GC	FP	gossipcop-953243	0	0.576	'Second Act' Film Review: Jennifer Lopez's Charm Squandered	thewrap.com		
+GC -> GC	FP	gossipcop-853496	0	0.554	"Sharon, Ozzy Osbourne renew wedding vows one year after brief split"	daytondailynews.com		
+GC -> GC	FP	gossipcop-861496	0	0.639	Here’s Why Leonardo DiCaprio Surrendered an Oscar to the Government	bangersandjams.com		
+GC -> GC	FP	gossipcop-878491	0	0.594	List of actors with two or more Academy Awards in acting categories	wikipedia.org		
+GC -> GC	FP	gossipcop-913135	0	0.648	Justin Bieber and Selena Gomez Go to the Airport Ahead of Valentine's Day	frostsnow.com		
+GC -> GC	FP	gossipcop-845241	0	0.817	"OMG! Kim Kardashian Catches a ""Tramp"" in Scott Disick's Hotel Room After He Goes Drinking & Partying to Get Over Kourtney"	longroom.com		
+GC -> GC	FP	gossipcop-923148	0	0.84	"Donald Trump Can Run, but He Can’t Hide: N.Y. Attorney General"	vanityfair.com		
+GC -> GC	FP	gossipcop-847361	0	0.786	Kelly Ripa's previous 'Live!' co-hosts react to her choosing Ryan Seacrest	aol.com		
+GC -> GC	FN	gossipcop-2266317886	1	0.383	Everything That Happened Backstage After Bindi Irwin and Derek Hough Won Dancing With the Stars!	glamour.com		
+GC -> GC	FN	gossipcop-2369722026	1	0.394	kAqH 30 Karrueche tran et quavo	norvegiani.xyz		
+GC -> GC	FN	gossipcop-1154955596	1	0.407	Meghan and Kate’s double baby joy: Due on the same day!	newidea.com.au		
+GC -> GC	FN	gossipcop-4970023834	1	0.476	Rosie Huntington-Whiteley and Jason Statham Are Engaged! Model Debuts Giant Diamond Ring at the 2016 Golden Globes	eonline.com		
+GC -> GC	FN	gossipcop-2877943909	1	0.231	"Ellen DeGeneres gives waitress $10,000: Server gets big tip after picking up soldiers' tab"	abc15.com		
+GC -> GC	FN	gossipcop-5162567437	1	0.43	Celebrities Are Just as Obsessed with the Royal Wedding as We Are	marthastewartweddings.com		
+GC -> GC	FN	gossipcop-567316461	1	0.33	Sheryl Crow	hsn.com		
+GC -> GC	FN	gossipcop-7374728839	1	0.382	Anmer Hall	wikipedia.org		
+GC -> GC	FN	gossipcop-6436588959	1	0.283	All the Celebrities Who Have Spoken Out About Equal Pay in Hollywood	thecut.com		
+GC -> GC	FN	gossipcop-510991031	1	0.501	Prince Harry and Meghan Markle could visit the United States sooner than expected	businessinsider.com		
+GC -> GC	FN	gossipcop-9897418113	1	0.317	Andy Cohen Calls Kathy Griffin's Accusations of Drug Use '100% False'	people.com		
+GC -> GC	FN	gossipcop-2636027307	1	0.061	Every Political Moment at the 2017 Emmy Awards	time.com		
+GC -> GC	FN	gossipcop-7270137451	1	0.425	Sage Steele slammed for Instagram post about protests at airport	usatoday.com		
+GC -> GC	FN	gossipcop-3633673086	1	0.455	"Jennifer Lopez speaks out about the future, marriage and the very real impact of positive mantras"	journalpost.com		
+GC -> GC	FN	gossipcop-7808487578	1	0.482	Khloe Kardashian: 'I'm Really Angry and Confused and Irritated at Life'	go.com		
+GC -> GC	FN	gossipcop-7122770142	1	0.522	Kendall Jenner Feels 'Insecure' Now That 16-Year-Old Kaia Gerber Is Catching Up	okmagazine.com		
+GC -> GC	FN	gossipcop-9674254373	1	0.501	Kim Kardashian Sued For Allegedly Stealing Lighting Technique For Selfies	iheart.com		
+GC -> GC	FN	gossipcop-6331772162	1	0.225	Rosie O'Donnell's Ex-Wife Michelle Rounds Dead at 46 of Apparent Suicide	tmz.com		
+GC -> GC	FN	gossipcop-7565530293	1	0.346	Omarosa: ‘Celeb Apprentice’ Alum Hospitalized After White House Injury — Report	hollywoodlife.com		
+GC -> GC	FN	gossipcop-3709627447	1	0.179	"See the adorable new family photo of William, Kate and kids from this year's Christmas card"	usatoday.com		
+GC -> GC	FN	gossipcop-6643858010	1	0.469	Khloe Kardashian has fans convinced she's expecting a baby girl	standard.co.uk		
+GC -> GC	FN	gossipcop-8451664003	1	0.134	Star Wars: Episode VIII	imdb.com		
+GC -> GC	FN	gossipcop-8004963150	1	0.532	Khloe Kardashian Issues Warning About What Fans Will See On Tonight’s 'KUWTK'	okmagazine.com		
+GC -> GC	FN	gossipcop-6856403190	1	0.383	Will Smith Addresses Jada Pinkett Smith Divorce Rumors: Watch	usmagazine.com		
+GC -> GC	FN	gossipcop-9188803952	1	0.498	Ariana Grande Shut Down Pregnancy Rumors In A Series Of Hilarious Tweets	bustle.com		
+PF -> GC	FP	gossipcop-878960	0	0.659	2017 Creative Arts Emmys: Complete Winners List	etonline.com		
+PF -> GC	FP	gossipcop-953668	0	0.743	» This Celeb Fashion Trend Is Growing at Nascar-Level SpeedNascar Site	125sites.com		
+PF -> GC	FP	gossipcop-863338	0	0.573	Who is 'Game of Thrones'' Slimiest Snake? Infographic Tallies the Results	thewrap.com		
+PF -> GC	FP	gossipcop-841839	0	0.582	French Montana Gets Dragged for Calling Black Woman ‘Dusty Rusty Ass Hoe’ With Nappy Hair	theroot.com		
+PF -> GC	FP	gossipcop-941237	0	0.749	Ariana Grande says she has PTSD after Manchester attack	bbc.com		
+PF -> GC	FP	gossipcop-875393	0	0.652	Moon's Path In Front of Sun Eclipsed Malia Obama's Harvard Move-In	nbcnews.com		
+PF -> GC	FP	gossipcop-896063	0	0.527	Wells Adams Just Took Sarah Hyland On The Most Bachelor-Style Date Ever	bustle.com		
+PF -> GC	FP	gossipcop-907040	0	0.521	"Seen Jamie Scott From ""One Tree Hill"" Lately?"	msn.com		
+PF -> GC	FP	gossipcop-898443	0	0.573	Robin Thicke's Pregnant Girlfriend Poses for an Impromptu Nude Photo Shoot to Celebrate Birthday	people.com		
+PF -> GC	FP	gossipcop-866744	0	0.644	RHOC: Kelly Dodd cries after feeling betrayed by pal Vicki Gunvalson	dailymail.co.uk		
+PF -> GC	FP	gossipcop-916850	0	0.515	The Show Goes On for Arrested ‘Housewife’ Luann de Lesseps	nytimes.com		
+PF -> GC	FP	gossipcop-848391	0	0.672	Prince Philip to step down from carrying out royal engagements	bbc.com		
+PF -> GC	FP	gossipcop-938190	0	0.625	Riverdale's Lili Reinhart Gets Real About Her Cystic Acne On Social Media While Showing Off Her Breakouts	narcity.com		
+PF -> GC	FP	gossipcop-913861	0	0.818	'You are not my friend': Kim Cattrall lashes out at Sarah Jessica Parker after brother's death	theguardian.com		
+PF -> GC	FP	gossipcop-880338	0	0.638	"Ben Platt Is Hollywood's Favorite Broadway Star: See Beyoncé, Emma Stone & 13 More Celebs With the Dear Evan Hansen Actor"	bojtv.com		
+PF -> GC	FP	gossipcop-927414	0	0.734	Carrie Underwood Posts Photo of Her Face 5 Months After Stitches	allure.com		
+PF -> GC	FP	gossipcop-857982	0	0.571	Russell Wilson Returns to Host Nickelodeon Kids’ Choice Sports Awards 2017: Full List of Nominees	variety.com		
+PF -> GC	FP	gossipcop-867440	0	0.541	"Rita Ora Is Feeling the '70s Vibes, 3 Ways in 1 Day"	buycelebrityclothes.com		
+PF -> GC	FP	gossipcop-847722	0	0.713	Jimmy Kimmel finds 'inspiration' in Shaun White for thriving with same disease as his newborn son	ew.com		
+PF -> GC	FP	gossipcop-869682	0	0.597	American Horror Story Designer Breaks Down All Those Terrifying Posters	ew.com		
+PF -> GC	FP	gossipcop-908254	0	0.548	Maisie Williams Will Be a Bridesmaid at Sophie Turner and Joe Jonas’s Wedding	vogue.com		
+PF -> GC	FP	gossipcop-906443	0	0.52	"Princess Charlotte is the boss at home, the queen reveals"	today.com		
+PF -> GC	FP	gossipcop-925795	0	0.636	Joe Alwyn refuses to discuss his relationship with Taylor Swift	dailymail.co.uk		
+PF -> GC	FP	gossipcop-896762	0	0.674	Behold: Kylie Jenner's Secret to Perfectly Shaped Brows	health.com		
+PF -> GC	FP	gossipcop-924666	0	0.513	Billie Lourd remembers late grandmother Debbie Reynolds on her birthday	independent.ie		
+PF -> GC	FN	gossipcop-8137449994	1	0.461	Lisa Kudrow	wikipedia.org		
+PF -> GC	FN	gossipcop-3724090406	1	0.303	Kris Jenner gets hammered and takes on karaoke in boozy night in with the Kardashians	mirror.co.uk		
+PF -> GC	FN	gossipcop-994450447	1	0.449	J.Lo and A-Rod Have More In Common Than You Think	people.com		
+PF -> GC	FN	gossipcop-4853076939	1	0.352	Savannah Chrisley Dumped By NBA Player Boyfriend Luke Kennard	radaronline.com		
+PF -> GC	FN	gossipcop-7622692972	1	0.429	Al Roker Reacts to Matt Lauer's Recent Public Statement Following 'Today' Show Firing (Exclusive)	etonline.com		
+PF -> GC	FN	gossipcop-8594997526	1	0.38	Brad Pitt and an unexpected approach to… Jennifer Aniston! – Daily News Online	dailynewsonline.com		
+PF -> GC	FN	gossipcop-2744475342	1	0.49	Friends fears for Jessica Simpson	dailytelegraph.com.au		
+PF -> GC	FN	gossipcop-324494433	1	0.49	Ben Affleck & Jennifer Garner File For Divorce Amid Reconciliation Rumors	huffingtonpost.com		
+PF -> GC	FN	gossipcop-3461420682	1	0.461	"Software download - freeware, shareware - RSS - Download Typhoon"	rssing.com		
+PF -> GC	FN	gossipcop-7537940376	1	0.264	Fergie and Josh Duhamel split	torontosun.com		
+PF -> GC	FN	gossipcop-5761155644	1	0.418	Mariah Carey NOT Disneyland Diva  Despite Report			
+PF -> GC	FN	gossipcop-1063768757	1	0.474	Emma Stone’s Next Role Will Have the Most Extreme Hair Color Yet	vogue.com		
+PF -> GC	FN	gossipcop-6231788357	1	0.407	Nicole Kidman and Keith Urban take PDA to a new level on Cannes red carpet	stuff.co.nz		
+PF -> GC	FN	gossipcop-777705305	1	0.493	Malicious Miranda! Inside Lambert’s Ruthless Revenge Against Blake Shelton	radaronline.com		
+PF -> GC	FN	gossipcop-4302049835	1	0.315	Tom Hiddleston’s GQ Interview Not ‘Pre-Approved’ By Taylor Swift	inquisitr.com		
+PF -> GC	FN	gossipcop-2123292210	1	0.492	Feuding Over Friends! Jen ‘Secretly Despises’ Justin’s Creepy Pals	radaronline.com		
+PF -> GC	FN	gossipcop-7043884479	1	0.484	CNN confuses Faith Evans and Faith Hill and Twitter is roasting them: faith-evans-cnn-mistake	bossip.com		
+PF -> GC	FN	gossipcop-523856751	1	0.491	Tom Hiddleston Stunned Taylor Swift Referenced Him On New Album: Here’s Why	hollywoodlife.com		
+PF -> GC	FN	gossipcop-9732770662	1	0.292	New Photos of Selena Gomez and Justin Bieber's Breakfast Reunion Have Surfaced	harpersbazaar.com		
+PF -> GC	FN	gossipcop-1686501961	1	0.478	Latest News on Fired NBC Today Show Anchor	townandcountrymag.com		
+PF -> GC	FN	gossipcop-5810460358	1	0.5	Angelina Jolie Rejected Jennifer Aniston's Invite to Have Dinner Together (EXCLUSIVE)	intouchweekly.com		
+PF -> GC	FN	gossipcop-7825918333	1	0.405	"Kylie Jenner & Khloe Kardashian Share Odd Pregnancy Cravings: Peanut Butter, Pickles & More"	hollywoodlife.com		
+PF -> GC	FN	gossipcop-8335903982	1	0.501	Elizabeth NOT Blacklisting Blacklisting s Members Of Meghan Markle Family  Despite Report			
+PF -> GC	FN	gossipcop-4709511106	1	0.461	Nicki Minaj's Daughter	wattpad.com		
+PF -> GC	FN	gossipcop-8963237866	1	0.482	"Ariel Winter Slams Media, Body Shamers In Twitter Rant"	msn.com		
+GC -> PF	FP	politifact1014	0	0.751	Trump on Prejean: Same as Obama	politico.com		
+GC -> PF	FP	politifact13352	0	0.763	Donald Trump Sets Conditions for Defending NATO Allies Against Attack	nytimes.com		
+GC -> PF	FP	politifact13477	0	0.798	Rand Paul: Will Donald Trump betray voters by hiring John Bolton?	rare.us		
+GC -> PF	FP	politifact600	0	0.872	Daily Fuel Gauge Report Aug 1	archive.org		
+GC -> PF	FP	politifact497	0	0.561	Obama Criticizes McCain on Lobbyists	youtube.com		
+GC -> PF	FP	politifact384	0	0.571	john.he.is	youtube.com		
+GC -> PF	FP	politifact13229	0	0.741	Donald Trump featured in new jihadist recruitment video	washingtonpost.com		
+GC -> PF	FP	politifact13619	0	0.685	"Trump asking Congress, not Mexico, to pay for border wall"	cnn.com		
+GC -> PF	FP	politifact374	0	0.639	The Associated Press: Obama Hits Clinton on NAFTA Support	archive.org		
+GC -> PF	FP	politifact906	0	0.82	Report on Geithners tax issues			
+GC -> PF	FP	politifact11989	0	0.608	Memory Lapse? Trump Seeks Distance From 'Advisor' With Past Ties to Mafia	go.com		
+GC -> PF	FP	politifact1213	0	0.801	The Colbert Report	colbertnation.com		
+GC -> PF	FP	politifact651	0	0.565	Renewing Americas Promise			
+GC -> PF	FP	politifact785	0	0.647	"Obama Urges Bernanke, Paulson to Fight Foreclosures, Hold Homeownership Summit"	archive.org		
+GC -> PF	FP	politifact13855	0	0.635	Remarks by President Trump in a Listening Session on Healthcare	archive.org		
+GC -> PF	FP	politifact1277	0	0.666	Transcript Briefing by Press Secretary Robert Gibbs			
+GC -> PF	FP	politifact14114	0	0.785	Transcript: Interview with Donald Trump	economist.com		
+GC -> PF	FP	politifact182	0	0.775	US Government Accountability Office Report to Congressional Committees	gao.gov		
+GC -> PF	FP	politifact12627	0	0.622	Trump's Tough Talk on Hedge-Fund Taxes Doesn't Match His Plan	bloomberg.com		
+GC -> PF	FP	politifact13395	0	0.646	Clinton campaign’s claim that Trump would ‘force schools to allow guns in classrooms’	washingtonpost.com		
+GC -> PF	FP	politifact1560	0	0.885	Resource Not Available	cdc.gov		
+GC -> PF	FP	politifact608	0	0.704	Sen. Barack Obama's answer to meeting energy demands	youtube.com		
+GC -> PF	FP	politifact14511	0	0.89	Schneiderman suing Trump over DACA cites 'discriminatory animus'	msnbc.com		
+GC -> PF	FP	politifact14225	0	0.58	Ivanka Trump: Father feels 'vindicated' after Comey hearing	foxnews.com		
+GC -> PF	FP	politifact13443	0	0.575	Families Facing Tax Increases Under Trump's Tax Plan	taxpolicycenter.org		
+GC -> PF	FN	politifact14832	1	0.182	BREAKING: Roy Moore’s Accuser Arrested And Charged With Falsification	usamirrornews.com		
+GC -> PF	FN	politifact15242	1	0.404	Actress Emma Stone ‘For the first time in history we have a president that…			
+GC -> PF	FN	politifact13591	1	0.195	"Mom applies a remedy to her baby, moments later he dies. Be careful with this, moms!"	smag31.com		
+GC -> PF	FN	politifact14749	1	0.267	JUST IN: WaPo Reporter Who Broke News On Judge Roy Moore Story Has A Criminal History Of “Faking” * 100PercentFedUp.com	100percentfedup.com		
+GC -> PF	FN	politifact14795	1	0.31	Saudi Arabia to Behead 6 School Girls for Being With Their Male Friends Without Parents or a Guardian	archive.org		
+GC -> PF	FN	politifact14668	1	0.163	Tulsa School closes after brutal fire.	react365.com		
+GC -> PF	FN	politifact14517	1	0.257	UPDATE: Florida Governor Rick Scott Now Listed As &#8216;Critical&#8217; After Bizarre Hurricane Cleanup Accident	trendolizer.com		
+GC -> PF	FN	politifact14954	1	0.165	82-Year-Old Who Killed A Muslim In Self-Defense Gets The Death Penalty	archive.org		
+GC -> PF	FN	politifact15204	1	0.103	"Emma Gonzalez Bullied School Shooter, Isn’t Sorry; Then Retweets Message Blaming “White Boys’ Entitlement” As Cause Of All School Shootings"	projectrepublictoday.com		
+GC -> PF	FN	politifact15591	1	0.469	Broward County Sheriff Fired For Lying About Parkland	yournewswire.com		
+GC -> PF	FN	politifact14123	1	0.376	JUST IN: Barack Obama ARRESTED in a Japanese Drug Bust	archive.org		
+GC -> PF	FN	politifact15534	1	0.273	NASA ANNOUNCED THAT IT COMMUNICATED WITH FOUR RACES OF ALIENS	thelifebuzz.com		
+GC -> PF	FN	politifact14733	1	0.363	UPDATE: Malia Obama Among 10 Arrested In Racist Antifa Attack	proxywhore.com		
+GC -> PF	FN	politifact14008	1	0.387	BREAKING: MALIA OBAMA EXPELLED FROM HARVARD	archive.org		
+GC -> PF	FN	politifact15178	1	0.498	Former presidents walk fine line in Trump’s America	politico.com		
+GC -> PF	FN	politifact14750	1	0.251	BREAKING! Roy Moore’s Accuser Worked for Democratic Leaders and Is Actively Campaigning for Moore’s Opponent ? Activist Mommy	activistmommy.com		
+GC -> PF	FN	politifact13794	1	0.425	"BREAKING: Trump Just Gave Every WORKING, LEGAL Man Woman And Child In The USA $612 EACH! -"	archive.org		
+GC -> PF	FN	politifact15097	1	0.339	Target Recalls Water Absorbing Toys Due to Serious Ingestion Hazard	cpsc.gov		
+GC -> PF	FN	politifact15188	1	0.285	Florida passes bill legalizing recreational use of marijuana	abcnews-us.com		
+GC -> PF	FN	politifact14863	1	0.286	BREAKING: Illegal Muslim From Iran Arrested For Starting California Wildfire	trendolizer.com		
+GC -> PF	FN	politifact15334	1	0.246	‘Smallville’ Star Confesses She Sold Children To Rothschilds And Clintons	yournewswire.com		
+GC -> PF	FN	politifact15419	1	0.523	Hillary Clinton Furious At ‘Special Gift’ Melania Trump Sent Her From Her Hospital Bed	jumboreport.com		
+GC -> PF	FN	politifact13698	1	0.434	trueamericans.me -&nbspThis website is for sale! -&nbsptrueamericans Resources and Information.	trueamericans.me		
+GC -> PF	FN	politifact13999	1	0.263	Texas law enforcement officer fatally shot upon arriving for work by 3 Muslim refugee. Do you support to deport them?	archive.org		
+GC -> PF	FN	politifact13745	1	0.288	GOP Official Who Says America Needs ?Another 9/11? Shares _______________ With Trump	archive.org		
