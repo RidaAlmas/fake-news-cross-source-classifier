@@ -1,5 +1,7 @@
 # Cross-Source Headline Classification: Do Fake-News Patterns Transfer from PolitiFact to GossipCop?
 
+Question: if a classifier learns to predict real/fake labels from headlines on one source (PolitiFact, politics), does it still work on a different source (GossipCop, entertainment)?
+
 **Live demo:** https://fake-news-cross-source-classifier.streamlit.app/
 
 ![Demo screenshot](results/demo_screenshot.png)
